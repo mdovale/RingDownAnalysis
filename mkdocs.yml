@@ -1,0 +1,47 @@
+site_name: RingDownAnalysis
+site_description: Frequency and quality factor estimation of exponentially decaying sinusoids
+site_url: https://mdovale.github.io/RingDownAnalysis/
+repo_url: https://github.com/mdovale/RingDownAnalysis
+repo_name: mdovale/RingDownAnalysis
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - toc.follow
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Reference:
+      - Overview: reference/index.md
+      - Signals: reference/signals.md
+      - Frequency estimators: reference/frequency-estimators.md
+      - Segmented demodulation: reference/segmented-demodulation.md
+      - Profile Q: reference/profile-q.md
+      - Envelope diagnostic: reference/envelope.md
+      - Q selection: reference/selection.md
+      - Nonlinear damping: reference/nonlinear-damping.md
+      - Cramér-Rao bounds: reference/crlb.md
+      - Data loading: reference/data-loading.md
+      - Single-record analysis: reference/analyzer.md
+      - Batch analysis: reference/batch.md
+      - Monte Carlo: reference/monte-carlo.md
+      - Plotting: reference/plotting.md
+exclude_docs: |
+  api/
+  data_format.md
+  investigations/
+  presentations/
+  tn/
+validation:
+  links:
+    not_found: warn
+    absolute_links: ignore
+    unrecognized_links: warn
+    anchors: warn
