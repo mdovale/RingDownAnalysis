@@ -1,5 +1,8 @@
 # Frequency and quality factor estimation of exponentially decaying sinusoids
 
+[![PyPI](https://img.shields.io/pypi/v/ringdownanalysis)](https://pypi.org/project/ringdownanalysis/)
+[![tests](https://github.com/mdovale/RingDownAnalysis/actions/workflows/ci.yml/badge.svg)](https://github.com/mdovale/RingDownAnalysis/actions/workflows/ci.yml)
+
 This repository contains theoretical analysis, numerical simulations, and experimental data analysis for **frequency and quality-factor (Q) estimation** of ring-down signals. Ring-down signals are exponentially decaying sinusoids that arise from measurements of harmonic oscillators with quality factor Q, where the amplitude decays exponentially due to energy dissipation.
 
 ## Quickstart
