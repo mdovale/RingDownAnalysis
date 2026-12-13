@@ -76,6 +76,9 @@ docs/**/*.html
 # Sphinx build outputs
 docs/api/_build/
 
+# MkDocs
+/site/
+
 # LaTeX build outputs
 *.aux
 *.out
